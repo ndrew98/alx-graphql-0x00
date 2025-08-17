@@ -1,11 +1,17 @@
 query {
-  character(id: 2) {
-    id
-    name
-    status
-    species
-    type
-    gender
+  characters(page: 2) {
+    info {
+      count
+      pages
+      next
+      prev
+    }
+    results {
+      id
+      name
+      status
+      image
+    }
   }
 }
 
