@@ -1,0 +1,22 @@
+{
+  "data": {
+    "characters": {
+      "info": {
+        "count": 826,
+        "pages": 42,
+        "next": 5,
+        "prev": 3
+      },
+      "results": [
+        {
+          "id": "61",
+          "name": "Blamph",
+          "status": "unknown",
+          "image": "https://..."
+        }
+        // more characters for page 4...
+      ]
+    }
+  }
+}
+

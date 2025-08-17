@@ -1,0 +1,22 @@
+{
+  "data": {
+    "characters": {
+      "info": {
+        "count": 826,
+        "pages": 42,
+        "next": 2,
+        "prev": null
+      },
+      "results": [
+        {
+          "id": "1",
+          "name": "Rick Sanchez",
+          "status": "Alive",
+          "image": "https://..."
+        }
+        // more characters for page 1...
+      ]
+    }
+  }
+}
+
